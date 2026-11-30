@@ -32,7 +32,7 @@
   "title": "Bokulpur",
   "release": "2022-11-06",
   "seasons": 3,
-  "episodes": 1125,
+  "episodes": 1126,
   "genres": "Drama, Comedy",
   "cast": "Anisur Rahman Milon, Arfan Ahmed, Shyamal Mawla, Sushoma sarkar, Dipa Khondaker, Sharaf Ahmed Jibon, Saidur Rahman Pavel, Tahmina Sultana Mou",
   "directors": "Kaiser Ahmed, Hasan Rezaul",
@@ -1904,7 +1904,7 @@
   "title": "Khusbu",
   "release": "2025-09-13",
   "seasons": 19,
-  "episodes": 362,
+  "episodes": 363,
   "genres": "Series",
   "cast": "Samira Khan Mahi, Intekhab Dinar, Nazia Haque Orsha, Misti Ghosh, Fazlur Rahman Babu",
   "directors": "Sazzad Shuman",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-14",
   "seasons": 5,
-  "episodes": 91,
+  "episodes": 92,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2507,6 +2507,66 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/chadni-poshore-ke",
+  "kind": "গান",
+  "og_type": "video.movie",
+  "title": "Chadni Poshore Ke",
+  "release": "2026-11-29",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/pothhara-pakhi",
+  "kind": "গান",
+  "og_type": "video.movie",
+  "title": "Pothhara Pakhi",
+  "release": "2026-11-29",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/gorur-garir-dui-chakka",
+  "kind": "গান",
+  "og_type": "video.movie",
+  "title": "Gorur Garir Dui Chakka",
+  "release": "2026-11-29",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/o-amar-ural-pongkhire",
+  "kind": "গান",
+  "og_type": "video.movie",
+  "title": "O Amar Ural Pongkhire",
+  "release": "2026-11-29",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/chokh-gelo-pakhi",
+  "kind": "গান",
+  "og_type": "video.movie",
+  "title": "Chokh Gelo Pakhi",
+  "release": "2026-11-29",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/tor-shathe-namlamre-pothe",
+  "kind": "গান",
+  "og_type": "video.movie",
+  "title": "Tor Shathe Namlamre Pothe",
+  "release": "2026-11-29",
+  "access": "ফ্রি",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -12434,66 +12494,6 @@
   "kind": "সিনেমা",
   "og_type": "video.movie",
   "title": "Teroti Proshno - Kazi Hayat",
-  "release": "2024-04-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/teroti-proshno-kusum-sikder",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Teroti Proshno - Kusum Sikder",
-  "release": "2024-04-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/teroti-proshno-toma-mirza",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Teroti Proshno - Toma Mirza",
-  "release": "2024-04-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/teroti-proshno-sohel-rana",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Teroti Proshno - Sohel Rana",
-  "release": "2024-04-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/teroti-proshno-zayed-khan",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Teroti Proshno - Zayed Khan",
-  "release": "2024-04-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/teroti-proshno-azmeri-haque-badhon",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Teroti Proshno - Azmeri Haque Badhon",
-  "release": "2024-04-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/teroti-proshno-omar-sani",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Teroti Proshno - Omar Sani",
   "release": "2024-04-29",
   "access": "ফ্রি",
   "origin": ""
