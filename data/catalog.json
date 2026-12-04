@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:20:58.183Z",
+ "generated_at": "2026-12-04T11:41:28.107Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
@@ -9,7 +9,7 @@
   "deeptoplay": {
    "name": "দীপ্ত প্লে",
    "status": "ok",
-   "count": 193
+   "count": 195
   },
   "addatimes": {
    "name": "অ্যাডাটাইমস",
@@ -22721,6 +22721,16 @@
   {
    "platform": "deeptoplay",
    "kind": "micro-drama",
+   "title": "Dw L Untangling History",
+   "url": "https://www.deeptoplay.com/micro-drama/dw-l-untangling-history",
+   "published": "",
+   "minutes": "",
+   "access": "",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "platform": "deeptoplay",
+   "kind": "micro-drama",
    "title": "Ekaler Haate Shekaler Shathe",
    "url": "https://www.deeptoplay.com/micro-drama/ekaler-haate-shekaler-shathe",
    "published": "",
@@ -22887,6 +22897,16 @@
    "minutes": "",
    "access": "",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "deeptoplay",
+   "kind": "series",
+   "title": "Ai Junior",
+   "url": "https://www.deeptoplay.com/series/ai-junior",
+   "published": "",
+   "minutes": "",
+   "access": "",
+   "first_seen": "2026-12-04"
   },
   {
    "platform": "deeptoplay",
