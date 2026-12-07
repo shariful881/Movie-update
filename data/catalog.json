@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T04:20:10.967Z",
+ "generated_at": "2026-12-07T04:42:03.560Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
    "status": "ok",
-   "count": 151
+   "count": 572
   },
   "deeptoplay": {
    "name": "দীপ্ত প্লে",
@@ -24581,12 +24581,42 @@
   {
    "platform": "iscreen",
    "kind": "movie",
+   "title": "Anno Ekushe",
+   "url": "https://iscreen.com.bd/content/details/video/anno-ekushe",
+   "published": "2024-02-01",
+   "minutes": 87,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "Antaratma",
+   "url": "https://iscreen.com.bd/content/details/episode/antaratma-zkewmnkv",
+   "published": "2025-12-17",
+   "minutes": 126,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
    "title": "Antaratma",
    "url": "https://iscreen.com.bd/content/details/video/antaratma",
    "published": "2025-12-02",
    "minutes": 126,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "Bangla",
+   "url": "https://iscreen.com.bd/content/details/video/bangla",
+   "published": "2024-02-01",
+   "minutes": 124,
+   "access": "paid",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -24632,11 +24662,31 @@
    "platform": "iscreen",
    "kind": "movie",
    "title": "Dorod",
+   "url": "https://iscreen.com.bd/content/details/episode/dorod-yflfxizp",
+   "published": "2025-09-18",
+   "minutes": 142,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "Dorod",
    "url": "https://iscreen.com.bd/content/details/video/dorod",
    "published": "2024-12-18",
    "minutes": 142,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "Gunjan Bibir Pala",
+   "url": "https://iscreen.com.bd/content/details/episode/gunjan-bibir-pala",
+   "published": "2024-05-01",
+   "minutes": 102,
+   "access": "paid",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -24802,6 +24852,16 @@
    "platform": "iscreen",
    "kind": "movie",
    "title": "Priyotoma",
+   "url": "https://iscreen.com.bd/content/details/episode/priyotoma-nhxuijdv",
+   "published": "2026-02-12",
+   "minutes": 138,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "Priyotoma",
    "url": "https://iscreen.com.bd/content/details/video/priyotoma",
    "published": "2026-02-05",
    "minutes": 138,
@@ -24892,6 +24952,16 @@
    "platform": "iscreen",
    "kind": "movie",
    "title": "Tagar",
+   "url": "https://iscreen.com.bd/content/details/episode/tagar-nakqsfuh",
+   "published": "2026-02-07",
+   "minutes": 139,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "Tagar",
    "url": "https://iscreen.com.bd/content/details/video/tagar",
    "published": "2026-01-25",
    "minutes": 139,
@@ -24911,12 +24981,112 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "840 (Ep-1)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-1",
+   "published": "2025-09-15",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-2)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-2",
+   "published": "2025-09-15",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-3)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-3",
+   "published": "2025-09-15",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-4)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-4",
+   "published": "2025-09-15",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-5)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-5",
+   "published": "2025-09-15",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-6)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-6",
+   "published": "2025-09-15",
+   "minutes": 21,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-7)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-7",
+   "published": "2025-09-15",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "840 (Ep-8)",
+   "url": "https://iscreen.com.bd/content/details/episode/840-ep-8",
+   "published": "2025-09-15",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Akhon Ki Chai (A democratic state requires reform of the state and politics)",
    "url": "https://iscreen.com.bd/content/details/video/akhon-ki-chai-a-democratic-state-requires-reform-of-the-state-and-politics",
    "published": "2024-11-01",
    "minutes": 25,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Amar Praner Manush Ache prane",
+   "url": "https://iscreen.com.bd/content/details/video/amar-praner-manush-ache-prane",
+   "published": "2023-11-28",
+   "minutes": 61,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Anakankhito Biye",
+   "url": "https://iscreen.com.bd/content/details/video/anakankhito-biye",
+   "published": "2023-11-29",
+   "minutes": 51,
+   "access": "paid",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -24951,6 +25121,26 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Bhai Boro Bipode",
+   "url": "https://iscreen.com.bd/content/details/video/bhai-boro-bipode",
+   "published": "2023-11-29",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Bishmoy",
+   "url": "https://iscreen.com.bd/content/details/video/bishmoy",
+   "published": "2024-02-01",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Biye Kori Kolpona",
    "url": "https://iscreen.com.bd/content/details/video/biye-kori-kolpona",
    "published": "2025-09-18",
@@ -24981,12 +25171,912 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Brazentina Club Epi-02",
+   "url": "https://iscreen.com.bd/content/details/episode/brazentina-club-epi-02",
+   "published": "2026-07-11",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Brishtir Ful",
    "url": "https://iscreen.com.bd/content/details/video/brishtir-ful",
    "published": "2025-11-06",
    "minutes": 47,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-1",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-1",
+   "published": "2024-05-23",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-100",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-100",
+   "published": "2025-10-26",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-101",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-101",
+   "published": "2025-10-26",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-102",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-102",
+   "published": "2025-10-26",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-103",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-103",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-104",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-104",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-105",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-105",
+   "published": "2025-10-26",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-106",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-106",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-107",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-107",
+   "published": "2025-10-26",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-108",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-108",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-109",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-109",
+   "published": "2025-10-26",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-110",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-110",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-111",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-111",
+   "published": "2025-10-27",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-112",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-112",
+   "published": "2025-10-27",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-113",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-113",
+   "published": "2025-10-27",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-114",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-114",
+   "published": "2025-10-27",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-115",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-115",
+   "published": "2025-10-27",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-116",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-116",
+   "published": "2025-10-28",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-117",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-117",
+   "published": "2025-10-28",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-118",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-118",
+   "published": "2025-10-28",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-119",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-119",
+   "published": "2025-10-28",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-120",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-120",
+   "published": "2025-10-28",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-121",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-121",
+   "published": "2025-10-30",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-122",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-122",
+   "published": "2025-10-30",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-123",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-123",
+   "published": "2025-10-30",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-124",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-124",
+   "published": "2025-10-30",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-125",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-125",
+   "published": "2025-10-30",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-126",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-126",
+   "published": "2025-10-30",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-127",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-127",
+   "published": "2025-10-30",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-128",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-128",
+   "published": "2025-10-30",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-129",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-129",
+   "published": "2025-10-30",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-130",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-130",
+   "published": "2025-10-30",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-131",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-131",
+   "published": "2025-10-31",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-132",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-132",
+   "published": "2025-10-31",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-133",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-133",
+   "published": "2025-10-31",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-134",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-134",
+   "published": "2025-10-31",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-135",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-135",
+   "published": "2025-10-31",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-136",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-136",
+   "published": "2025-10-31",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-137",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-137",
+   "published": "2025-10-31",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-138",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-138",
+   "published": "2025-10-31",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-139",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-139",
+   "published": "2025-10-31",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-140",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-140",
+   "published": "2025-10-31",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-141",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-141",
+   "published": "2025-11-02",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-142",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-142",
+   "published": "2025-11-02",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-143",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-143",
+   "published": "2025-11-02",
+   "minutes": 47,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-144",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-144",
+   "published": "2025-11-02",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-145",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-145",
+   "published": "2025-11-02",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-146",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-146",
+   "published": "2025-11-03",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-147",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-147",
+   "published": "2025-11-03",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-148",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-148",
+   "published": "2025-11-03",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-149",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-149",
+   "published": "2025-11-03",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-150",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-150",
+   "published": "2025-11-03",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-151",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-151",
+   "published": "2025-11-03",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-152",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-152",
+   "published": "2025-11-03",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-153",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-153",
+   "published": "2025-11-03",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-154",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-154",
+   "published": "2025-11-03",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-155",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-155",
+   "published": "2025-11-03",
+   "minutes": 59,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-3",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-3",
+   "published": "2024-05-24",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-4",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-4",
+   "published": "2024-05-24",
+   "minutes": 25,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-5",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-5",
+   "published": "2024-05-24",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-71",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-71",
+   "published": "2025-10-20",
+   "minutes": 45,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-72",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-72",
+   "published": "2025-10-20",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-73",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-73",
+   "published": "2025-10-20",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-74",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-74",
+   "published": "2025-10-20",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-75",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-75",
+   "published": "2025-10-20",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-76",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-76",
+   "published": "2025-10-21",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-77",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-77",
+   "published": "2025-10-21",
+   "minutes": 47,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-78",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-78-hherjpkh",
+   "published": "2025-10-21",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-79",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-79",
+   "published": "2025-10-20",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-80",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-80",
+   "published": "2025-10-20",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-81",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-81",
+   "published": "2025-10-23",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-82",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-82",
+   "published": "2025-10-23",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-83",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-83",
+   "published": "2025-10-23",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-84",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-84",
+   "published": "2025-10-23",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-85",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-85",
+   "published": "2025-10-23",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-86",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-86",
+   "published": "2025-10-23",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-87",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-87",
+   "published": "2025-10-23",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-88",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-88",
+   "published": "2025-10-23",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-89",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-89",
+   "published": "2025-10-23",
+   "minutes": 46,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-90",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-90",
+   "published": "2025-10-23",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-91",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-91",
+   "published": "2025-10-23",
+   "minutes": 44,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-92",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-92",
+   "published": "2025-10-23",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-93",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-93",
+   "published": "2025-10-23",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-94",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-94",
+   "published": "2025-10-23",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-95",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-95",
+   "published": "2025-10-23",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-96",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-96",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-97",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-97",
+   "published": "2025-10-26",
+   "minutes": 42,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-98",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-98",
+   "published": "2025-10-26",
+   "minutes": 43,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Broken Lives Episode-99",
+   "url": "https://iscreen.com.bd/content/details/episode/broken-lives-episode-99",
+   "published": "2025-10-26",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25017,6 +26107,216 @@
    "minutes": 46,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 1",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-1",
+   "published": "2024-09-25",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 10",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-10",
+   "published": "2024-09-27",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 11",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-11",
+   "published": "2024-09-27",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 13",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-13",
+   "published": "2024-09-27",
+   "minutes": 22,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 14",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-14",
+   "published": "2024-09-27",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 15",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-15",
+   "published": "2024-09-26",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 17",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-17",
+   "published": "2024-09-26",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 18",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-18",
+   "published": "2024-09-27",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 20",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-20",
+   "published": "2024-09-27",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 5",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-5",
+   "published": "2024-09-21",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 6",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-6",
+   "published": "2024-09-25",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 7",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-7",
+   "published": "2024-09-27",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro Episode 8",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-episode-8",
+   "published": "2024-09-27",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 01",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-01",
+   "published": "2026-03-24",
+   "minutes": 38,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 02",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-02",
+   "published": "2026-03-24",
+   "minutes": 40,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 03",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-03",
+   "published": "2026-03-24",
+   "minutes": 37,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 04",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-04",
+   "published": "2026-03-24",
+   "minutes": 35,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 05",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-05",
+   "published": "2026-03-24",
+   "minutes": 35,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 06",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-06",
+   "published": "2026-03-24",
+   "minutes": 35,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 07",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-07",
+   "published": "2026-03-24",
+   "minutes": 37,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Chokro S2 Episode 08",
+   "url": "https://iscreen.com.bd/content/details/episode/chokro-s2-episode-08",
+   "published": "2026-03-24",
+   "minutes": 52,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25141,12 +26441,72 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Foreign Baburchi",
+   "url": "https://iscreen.com.bd/content/details/video/foreign-baburchi",
+   "published": "2023-11-29",
+   "minutes": 41,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Forest Hill er Ek Dupure",
+   "url": "https://iscreen.com.bd/content/details/episode/forest-hill-er-ek-dupure-uinarzct",
+   "published": "2026-02-07",
+   "minutes": 45,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Forest Hill er Ek Dupure",
    "url": "https://iscreen.com.bd/content/details/video/forest-hill-er-ek-dupure",
    "published": "2025-10-09",
    "minutes": 45,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Gaan Diye Shuru",
+   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-xtydmfbf",
+   "published": "2023-12-01",
+   "minutes": 55,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Gaan Diye Shuru",
+   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-korjsneb",
+   "published": "2023-12-01",
+   "minutes": 62,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Gaan Diye Shuru",
+   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-aaqjlxep",
+   "published": "2023-12-01",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Gaan Diye Shuru",
+   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru",
+   "published": "2023-11-30",
+   "minutes": 66,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25181,12 +26541,372 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Kafela (Ashabe kahf, Cave of Seven Sleepers)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-ashabe-kahf-cave-of-seven-sleepers",
+   "published": "2024-02-29",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Hazrat Ayub (AS) Mazar)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-hazrat-ayub-as-mazar",
+   "published": "2024-03-01",
+   "minutes": 22,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Petra)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-petra",
+   "published": "2024-03-01",
+   "minutes": 22,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Shajara-e-Mubarak)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-shajara-e-mubarak",
+   "published": "2026-02-22",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Sultan Fateh’s Istanbul Victory & Aya Sufia Mosque)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-sultan-fateh-s-istanbul-victory-aya-sufia-mosque",
+   "published": "2024-03-01",
+   "minutes": 20,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Topkapi Museum)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-topkapi-museum",
+   "published": "2024-02-29",
+   "minutes": 22,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Tur Pahar)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-tur-pahar",
+   "published": "2024-03-01",
+   "minutes": 24,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kafela (Wubar Archaeological Site, Salalah Oman)",
+   "url": "https://iscreen.com.bd/content/details/episode/kafela-wubar-archaeological-site-salalah-oman",
+   "published": "2024-02-29",
+   "minutes": 27,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kede Chole Mon Aajkal Epi-01",
+   "url": "https://iscreen.com.bd/content/details/episode/kede-chole-mon-aajkal-epi-01",
+   "published": "2026-05-10",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kede Chole Mon Aajkal Epi-02",
+   "url": "https://iscreen.com.bd/content/details/episode/kede-chole-mon-aajkal-epi-02",
+   "published": "2026-05-10",
+   "minutes": 21,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kede Chole Mon Aajkal Epi-03",
+   "url": "https://iscreen.com.bd/content/details/episode/kede-chole-mon-aajkal-epi-03",
+   "published": "2026-05-10",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kede Chole Mon Aajkal Epi-04",
+   "url": "https://iscreen.com.bd/content/details/episode/kede-chole-mon-aajkal-epi-04",
+   "published": "2026-05-10",
+   "minutes": 22,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Kede Chole Mon Aajkal Epi-05",
+   "url": "https://iscreen.com.bd/content/details/episode/kede-chole-mon-aajkal-epi-05",
+   "published": "2026-05-10",
+   "minutes": 22,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Kismoter Keramoti",
    "url": "https://iscreen.com.bd/content/details/video/kismoter-keramoti",
    "published": "2026-01-08",
    "minutes": 58,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-1)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-1",
+   "published": "2025-09-09",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-10)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-10",
+   "published": "2025-11-03",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-11)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-11",
+   "published": "2025-11-09",
+   "minutes": 48,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-12)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-12",
+   "published": "2025-11-15",
+   "minutes": 38,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-13)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-13",
+   "published": "2025-11-23",
+   "minutes": 40,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-14)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-14",
+   "published": "2025-12-01",
+   "minutes": 32,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-15)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-15",
+   "published": "2025-12-06",
+   "minutes": 36,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-16)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-16",
+   "published": "2025-12-14",
+   "minutes": 53,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-17)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-17",
+   "published": "2026-01-13",
+   "minutes": 52,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-18)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-18",
+   "published": "2026-01-13",
+   "minutes": 55,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-19)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-19",
+   "published": "2026-01-13",
+   "minutes": 45,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-2)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-2",
+   "published": "2025-09-09",
+   "minutes": 43,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-3)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-3",
+   "published": "2025-09-19",
+   "minutes": 31,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-4)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-4",
+   "published": "2025-09-26",
+   "minutes": 43,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-5)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-5",
+   "published": "2025-10-01",
+   "minutes": 40,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-6)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-6",
+   "published": "2025-10-06",
+   "minutes": 34,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-7)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-7",
+   "published": "2025-10-12",
+   "minutes": 51,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-8)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-8",
+   "published": "2025-10-19",
+   "minutes": 46,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "LUX SUPER STAR (EP-9)",
+   "url": "https://iscreen.com.bd/content/details/episode/lux-super-star-ep-9",
+   "published": "2025-10-26",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Mamata Shankar er Shathe Kotha",
+   "url": "https://iscreen.com.bd/content/details/video/mamata-shankar-er-shathe-kotha-tgzoubbb",
+   "published": "2024-02-28",
+   "minutes": 20,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Manush Mondir",
+   "url": "https://iscreen.com.bd/content/details/video/manush-mondir",
+   "published": "2024-02-01",
+   "minutes": 50,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Matinee Show",
+   "url": "https://iscreen.com.bd/content/details/video/matinee-show",
+   "published": "2023-11-29",
+   "minutes": 56,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Mon Puran",
+   "url": "https://iscreen.com.bd/content/details/episode/mon-puran-yfibekmk",
+   "published": "2026-02-07",
+   "minutes": 41,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25261,12 +26981,172 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Paying Ghost",
+   "url": "https://iscreen.com.bd/content/details/video/paying-ghost",
+   "published": "2023-12-30",
+   "minutes": 54,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Porgacha",
+   "url": "https://iscreen.com.bd/content/details/video/porgacha",
+   "published": "2023-12-28",
+   "minutes": 21,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Porinam",
+   "url": "https://iscreen.com.bd/content/details/episode/porinam",
+   "published": "2026-04-23",
+   "minutes": 33,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Porokiya",
+   "url": "https://iscreen.com.bd/content/details/episode/porokiya",
+   "published": "2026-04-25",
+   "minutes": 29,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Prokriti O Jibon (Conservation of Shorebirds)",
+   "url": "https://iscreen.com.bd/content/details/episode/prokriti-o-jibon-conservation-of-shorebirds",
+   "published": "2025-11-09",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Prokriti O Jibon (Nature in Nazrul's Literature)",
+   "url": "https://iscreen.com.bd/content/details/episode/prokriti-o-jibon-nature-in-nazrul-s-literature",
+   "published": "2025-09-26",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Prokriti O Jibon (Sustainable and Environment-Friendly Tannery Management)",
+   "url": "https://iscreen.com.bd/content/details/episode/prokriti-o-jibon-sustainable-and-environment-friendly-tannery-management",
+   "published": "2025-10-19",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Prokriti O Jibon (World Elephant Day)",
+   "url": "https://iscreen.com.bd/content/details/episode/prokriti-o-jibon-world-elephant-day",
+   "published": "2025-09-26",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Prokriti O Jibon (World Migratory Bird Day)",
+   "url": "https://iscreen.com.bd/content/details/episode/prokriti-o-jibon-world-migratory-bird-day",
+   "published": "2025-10-12",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Proshroy",
+   "url": "https://iscreen.com.bd/content/details/video/proshroy",
+   "published": "2023-12-28",
+   "minutes": 47,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Protarona",
+   "url": "https://iscreen.com.bd/content/details/episode/protarona",
+   "published": "2026-04-23",
+   "minutes": 35,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Protishodh",
+   "url": "https://iscreen.com.bd/content/details/episode/protishodh",
+   "published": "2026-04-23",
+   "minutes": 36,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Round Table - Investment and export potential in the technology industry",
+   "url": "https://iscreen.com.bd/content/details/episode/round-table-investment-and-export-potential-in-the-technology-industry",
+   "published": "2026-01-28",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Sharmila Tagore er Shathe Kotha",
+   "url": "https://iscreen.com.bd/content/details/video/sharmila-tagore-er-shathe-kotha",
+   "published": "2024-02-29",
+   "minutes": 20,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Shesh Dekha",
+   "url": "https://iscreen.com.bd/content/details/video/shesh-dekha",
+   "published": "2023-12-29",
+   "minutes": 65,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Shobuj Shurer Shondhane (Season 1, Semi-Final)",
    "url": "https://iscreen.com.bd/content/details/video/shobuj-shurer-shondhane-season-1-semi-final",
    "published": "2026-01-18",
    "minutes": 31,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Shore-O",
+   "url": "https://iscreen.com.bd/content/details/video/shore-o",
+   "published": "2024-02-01",
+   "minutes": 45,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25301,6 +27181,66 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Six Episode 01",
+   "url": "https://iscreen.com.bd/content/details/episode/six-episode-01-xdrnznlf",
+   "published": "2026-03-16",
+   "minutes": 26,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Six Episode 02",
+   "url": "https://iscreen.com.bd/content/details/episode/six-episode-02",
+   "published": "2026-03-16",
+   "minutes": 28,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Six Episode 03",
+   "url": "https://iscreen.com.bd/content/details/episode/six-episode-03",
+   "published": "2026-03-16",
+   "minutes": 31,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Six Episode 04",
+   "url": "https://iscreen.com.bd/content/details/episode/six-episode-04",
+   "published": "2026-03-16",
+   "minutes": 29,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Six Episode 05",
+   "url": "https://iscreen.com.bd/content/details/episode/six-episode-05",
+   "published": "2026-03-16",
+   "minutes": 32,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Six Episode 06",
+   "url": "https://iscreen.com.bd/content/details/episode/six-episode-06",
+   "published": "2026-03-16",
+   "minutes": 31,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Smell Of Love",
    "url": "https://iscreen.com.bd/content/details/video/smell-of-love",
    "published": "2025-11-08",
@@ -25331,12 +27271,62 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Spotlight On Sports Time",
+   "url": "https://iscreen.com.bd/content/details/episode/spotlight-on-sports-time",
+   "published": "2025-10-08",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Straight Cut - Brigadier General H R M Rokan Uddin (Retd.)",
+   "url": "https://iscreen.com.bd/content/details/episode/straight-cut-brigadier-general-h-r-m-rokan-uddin-retd",
+   "published": "2025-11-24",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Straight Cut - Dr. Colonel (retd.) Oli Ahmad, Bir Bikrom",
+   "url": "https://iscreen.com.bd/content/details/episode/straight-cut-dr-colonel-retd-oli-ahmad-bir-bikrom",
+   "published": "2025-11-11",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Straight Cut - Faruque Ahmed",
+   "url": "https://iscreen.com.bd/content/details/episode/straight-cut-faruque-ahmed",
+   "published": "2026-02-08",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Straight Cut - Major (Retd.) Hafizuddin Ahmed\"",
    "url": "https://iscreen.com.bd/content/details/video/straight-cut-major-retd-hafizuddin-ahmed",
    "published": "2024-11-29",
    "minutes": 24,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Straight Cut - Mohammad Tajul Islam",
+   "url": "https://iscreen.com.bd/content/details/episode/straight-cut-mohammad-tajul-islam",
+   "published": "2025-11-02",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25351,12 +27341,322 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Straight Cut - Valiant Freedom Fighter Major (Retd.) Akhtaruzzaman",
+   "url": "https://iscreen.com.bd/content/details/episode/straight-cut-valiant-freedom-fighter-major-retd-akhtaruzzaman",
+   "published": "2026-02-01",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Suraiya",
    "url": "https://iscreen.com.bd/content/details/video/suraiya",
    "published": "2025-10-21",
    "minutes": 40,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Swastika Mukherjee er Shathe Kotha",
+   "url": "https://iscreen.com.bd/content/details/video/swastika-mukherjee-er-shathe-kotha",
+   "published": "2024-02-29",
+   "minutes": 21,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:   Mohammad Touqir Islam, Md. Jakir Hossain, Palash Kumar Ghosh, Rudra Roy",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mohammad-touqir-islam-md-jakir-hossain-palash-kumar-ghosh-rudra-roy",
+   "published": "2025-11-11",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Arfin Rumey, swarna",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-arfin-rumey-swarna",
+   "published": "2025-11-11",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Jayanta Chattopadhyay",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-jayanta-chattopadhyay",
+   "published": "2025-11-15",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Kabir Bakul &  Shithi Saha",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-kabir-bakul-shithi-saha",
+   "published": "2026-02-10",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Kazi Rajib Uddin Ahmed Chopol, Professor Dr. Ismat Ara Haider Lita, Tarik Amiry",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-kazi-rajib-uddin-ahmed-chopol-professor-dr-ismat-ara-haider-lita-tarik-amiry",
+   "published": "2025-11-12",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Kusum Sikder",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-kusum-sikder",
+   "published": "2024-04-27",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Moniruzzaman Monir & Ananya Acharjee",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-moniruzzaman-monir-ananya-acharjee",
+   "published": "2026-02-18",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Mostofa Sarwar Farooki - Tisha\"",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-mostofa-sarwar-farooki-tisha",
+   "published": "2024-04-26",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Rafiqul Alam & Luipa",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-rafiqul-alam-luipa",
+   "published": "2025-11-18",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Raihan Rafi & Momotaj Begum Chowdhury Kanon",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-raihan-rafi-momotaj-begum-chowdhury-kanon",
+   "published": "2025-10-28",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Shashwta Datta & Supriya Ghosh",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shashwta-datta-supriya-ghosh",
+   "published": "2026-02-17",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Singer Rofiqul Islam & Abida Sultana",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-singer-rofiqul-islam-abida-sultana",
+   "published": "2026-02-15",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon:  Swapna Reza & Hasin Jahan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-swapna-reza-hasin-jahan",
+   "published": "2025-11-19",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: \"Noya Note\" Web Film On iScreen",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-noya-note-web-film-on-iscreen",
+   "published": "2025-09-13",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: (Delwar Arjuda Saraf & Elma Siddiqui)",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-delwar-arjuda-saraf-elma-siddiqui-zemtvkai",
+   "published": "2025-07-22",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: (Kushum Shikder, Nidra Neha)",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-kushum-shikder-nidra-neha-xqvtzrfb",
+   "published": "2025-07-22",
+   "minutes": 32,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Abdun Noor Shajal",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-abdun-noor-shajal-guhcnofu",
+   "published": "2025-07-23",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Abm Sumon",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-abm-sumon-rpspirgq",
+   "published": "2025-07-22",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Abm Sumon",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-abm-sumon",
+   "published": "2024-04-28",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Abul Hayat, Dilara Zaman",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-abul-hayat-dilara-zaman-mgfdzzkz",
+   "published": "2025-07-22",
+   "minutes": 46,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Afsana Mimi",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-afsana-mimi-deontnmk",
+   "published": "2025-07-22",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Afzal Hossain",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-afzal-hossain-jklbcyik",
+   "published": "2025-07-24",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Afzal Hossain",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-afzal-hossain-ielbhzjq",
+   "published": "2025-07-22",
+   "minutes": 36,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Afzal Hossain - Shah Alam Kiron",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-afzal-hossain-shah-alam-kiron-rjqrvhxd",
+   "published": "2025-07-22",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Afzal Hossain - Shah Alam Kiron",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-afzal-hossain-shah-alam-kiron",
+   "published": "2024-04-28",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Agun & Armaan Khan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-agun-armaan-khan",
+   "published": "2025-10-23",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Akm Itmam, Priyam Archi, Angel Noor",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-akm-itmam-priyam-archi-angel-noor-srpjfkpb",
+   "published": "2025-07-23",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Alamgir-Riaz",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-alamgir-riaz-xcorimtt",
+   "published": "2025-07-22",
+   "minutes": 39,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Ali Raj",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-ali-raj-smhoucvv",
+   "published": "2025-07-23",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25371,12 +27671,382 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Taroka Kothon: Apu Biswas",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-apu-biswas-podgfong",
+   "published": "2025-07-22",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Apu Biswas",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-apu-biswas",
+   "published": "2024-04-28",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Ashna Habib Bhabna & Shwapnil Shojib",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-ashna-habib-bhabna-shwapnil-shojib",
+   "published": "2025-11-22",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Azad Abul Kalam Pavel, Abdullah Rana",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-azad-abul-kalam-pavel-abdullah-rana-wiukvrqe",
+   "published": "2025-07-23",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Azra Mahmood & Aklima Atika Konika",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-azra-mahmood-aklima-atika-konika-syggeobj",
+   "published": "2025-07-22",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Brindabon Das, Shahnaz Khushi",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-brindabon-das-shahnaz-khushi-svpjbtmj",
+   "published": "2025-07-22",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Chanchal Chowdhury",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-chanchal-chowdhury-tlpfpwvm",
+   "published": "2025-07-22",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Chashi Anni & Apu Biswas",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-chashi-anni-apu-biswas-qoyfxtbx",
+   "published": "2025-07-23",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Deepa Khandakar",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-deepa-khandakar",
+   "published": "2026-01-19",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Dr. Abu Ishahaq Hossain & Beauty",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-dr-abu-ishahaq-hossain-beaut",
+   "published": "2025-10-21",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Dr. Anima Roy",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-dr-anima-roy-lnughwtr",
+   "published": "2025-07-23",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Fazlur Rahman Babu & Sabuj Khan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-fazlur-rahman-babu-sabuj-khan",
+   "published": "2025-11-03",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Ferdausi Rahman",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-ferdausi-rahman-aqfgjfuh",
+   "published": "2025-07-23",
+   "minutes": 48,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Geetiara Safya Chowdhury",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-geetiara-safya-chowdhury",
+   "published": "2025-08-14",
+   "minutes": 31,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Habibur Rahman Khan, Motin Rahman",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-habibur-rahman-khan-motin-rahman",
+   "published": "2025-11-05",
+   "minutes": 35,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Imran - Konal",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-imran-konal-hnugzyzs",
+   "published": "2025-07-22",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Imran - Konal",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-imran-konal",
+   "published": "2024-04-28",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Joy Shahriar, Sahos Mostafiz & Nahid Hasan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-joy-shahriar-sahos-mostafiz-nahid-hasan",
+   "published": "2025-10-30",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Keka Ferdousi",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-keka-ferdousi-grbcnayg",
+   "published": "2025-07-22",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Khijir Hayat Khan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-khijir-hayat-khan",
+   "published": "2025-08-05",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Khurshid Alam",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-khurshid-alam-flvbgizm",
+   "published": "2025-07-22",
+   "minutes": 31,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Konal",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-konal",
+   "published": "2026-01-29",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Kornia",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-kornia-pwzlnqlj",
+   "published": "2025-07-22",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Kusum Sikder",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-kusum-sikder-tonjdewd",
+   "published": "2025-07-22",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Kusum Sikder & Nidra Neha",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-kusum-sikder-nidra-neha-vslayokg",
+   "published": "2025-07-22",
+   "minutes": 36,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Taroka Kothon: Kusum Sikder & Nidra Neha",
    "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-kusum-sikder-nidra-neha",
    "published": "2024-09-30",
    "minutes": 36,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Luipa",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-luipa",
+   "published": "2025-12-30",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: M. A. Salam, Snigdha Srabon, Swapan Das",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-m-a-salam-snigdha-srabon-swapan-das",
+   "published": "2025-11-25",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mahfuz - Bubly",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mahfuz-bubly-mizhmexa",
+   "published": "2025-07-22",
+   "minutes": 32,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mahfuz - Bubly",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-mahfuz-bubly",
+   "published": "2024-04-27",
+   "minutes": 32,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mahidul Islam &  Sharmin Tonni",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mahidul-islam-sharmin-tonni",
+   "published": "2026-01-28",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Maisha, Sharab Azman, Aniruddha Shuvo",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-maisha-sharab-azman-aniruddha-shuvo",
+   "published": "2026-01-11",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Manam Ahmed, Shuvro Dev",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-manam-ahmed-shuvro-dev-wwekdkxp",
+   "published": "2025-07-21",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Masum Reza",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-masum-reza-gjnmbhth",
+   "published": "2025-07-22",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Md. Khalilur Rahman",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-md-khalilur-rahman-hydnygsj",
+   "published": "2025-07-22",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Md. Latiful Islam Shibli",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-md-latiful-islam-shibli",
+   "published": "2026-02-05",
+   "minutes": 20,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mehazabien Chowdhury",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mehazabien-chowdhury",
+   "published": "2025-10-08",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mehreen",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mehreen-cthktqpc",
+   "published": "2025-07-22",
+   "minutes": 32,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25391,12 +28061,332 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Taroka Kothon: Mehreen Mahmud",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mehreen-mahmud",
+   "published": "2025-11-02",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mir Sabbir, Mukit Zakaria, Kishor",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mir-sabbir-mukit-zakaria-kishor",
+   "published": "2025-11-08",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Misha Sawdagor, Chatku Ahmed, Apu Biswas, Rahat Saiful",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-misha-sawdagor-chatku-ahmed-apu-biswas-rahat-saiful",
+   "published": "2026-01-11",
+   "minutes": 32,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Mostofa Sarwar Farooki - Tisha\"",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-mostofa-sarwar-farooki-tisha-ayzancmk",
+   "published": "2025-07-22",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Moushumi Hamid",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-moushumi-hamid-aqsuahrt",
+   "published": "2025-07-22",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Taroka Kothon: Moushumi Hamid",
    "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-moushumi-hamid",
    "published": "2024-08-31",
    "minutes": 25,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Muqeed Majumdar Babu",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-muqeed-majumdar-babu",
+   "published": "2025-10-26",
+   "minutes": 44,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Muza",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-muza-zbayndzt",
+   "published": "2025-07-22",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Muza",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-muza",
+   "published": "2024-04-28",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Naquib Khan, Naseem Ali Khan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-naquib-khan-naseem-ali-khan",
+   "published": "2025-10-20",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Naznin Hasan Chumki",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-naznin-hasan-chumki",
+   "published": "2026-01-12",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Nilima, Priota, Irana Ishrat, Atoshy intent",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-nilima-priota-irana-ishrat-atoshy-lxrnybet",
+   "published": "2025-07-23",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Nusraat Faria",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-nusraat-faria-llbrifmu",
+   "published": "2025-07-23",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Nusrat Imrose Tisha & Sariful Razz",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-nusrat-imrose-tisha-sariful-razz-nfxeyfll",
+   "published": "2025-07-22",
+   "minutes": 34,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Nusrat Imrose Tisha & Sariful Razz",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-nusrat-imrose-tisha-sariful-razz",
+   "published": "2024-04-28",
+   "minutes": 34,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Nusrat Imroz Tisha, Nasir Uddin Khan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-nusrat-imroz-tisha-nasir-uddin-khan-wdfujuua",
+   "published": "2025-07-23",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Omar Sani",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-omar-sani-tihoibdd",
+   "published": "2025-11-04",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Omar Sani",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-omar-sani-vwnyeqmx",
+   "published": "2025-07-22",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Party Web Drama On iScreen",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-party-web-drama-on-iscreen-vitaaodl",
+   "published": "2025-07-23",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Poet Rezauddin Stalin",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-poet-rezauddin-stalin",
+   "published": "2025-11-24",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Priyontee Urbee",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-priyontee-urbee",
+   "published": "2025-11-24",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Putul Sajia Sultana & Sabbir zaman",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-putul-sajia-sultana-sabbir-zaman",
+   "published": "2025-07-30",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Rafah Nanjeba Torsa",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-rafah-nanjeba-torsa",
+   "published": "2026-01-13",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Rajib Saleheen, Sujat Shimul",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-rajib-saleheen-sujat-shimul-wjdnoggf",
+   "published": "2025-07-23",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Rawnak Hasan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-rawnak-hasan",
+   "published": "2025-11-02",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Ripon Nag, Shanarei Devi Shanu, Dilruba Hossain Doyel",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-ripon-nag-shanarei-devi-shanu-dilruba-hossain-doyel",
+   "published": "2025-10-27",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Runa Laila",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-runa-laila-zypqrysg",
+   "published": "2025-07-22",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Sabbir zaman, Shan Shaykh",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-sabbir-zaman-shan-shaykh-dbmdzfsm",
+   "published": "2025-07-22",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Sadia Islam Mou & Biplob Saha",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-sadia-islam-mou-biplob-saha-hebjtdpa",
+   "published": "2025-07-23",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Safika Nasrin Mimi & Shafiq Tuhin",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-safika-nasrin-mimi-shafiq-tuhin",
+   "published": "2026-01-21",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Salahuddin Lavlu",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-salahuddin-lavlu-beloiayc",
+   "published": "2025-07-22",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Selina Azad & Nashid Kamal",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-selina-azad-nashid-kamal",
+   "published": "2026-02-01",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shaheen Samad, Dr. Nashid Kamal",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shaheen-samad-dr-nashid-kamal-fjshjstp",
+   "published": "2025-07-22",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25411,12 +28401,192 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Taroka Kothon: Shahid Mahmud Jangi, Pilu Khan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shahid-mahmud-jangi-pilu-khan",
+   "published": "2026-02-08",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shahnaz Khushi",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shahnaz-khushi-nipwtpuo",
+   "published": "2025-07-22",
+   "minutes": 40,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shamol Mawla",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shamol-mawla",
+   "published": "2025-11-10",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shithi Saha",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shithi-saha-syitftrb",
+   "published": "2025-07-23",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shommo Jyoti - Dibbo Jyoti",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shommo-jyoti-dibbo-jyoti-jnjogiiy",
+   "published": "2025-07-22",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shommo Jyoti - Dibbo Jyoti",
+   "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-shommo-jyoti-dibbo-jyoti",
+   "published": "2024-04-28",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Showpona Reza & Achintya Chayan",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-showpona-reza-achintya-chayan",
+   "published": "2025-10-22",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Shwapnil Shojib & Samiul Islam Poluck",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-shwapnil-shojib-samiul-islam-poluck",
+   "published": "2025-10-29",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Sudip Biswas Deep, Anindita Mimi & Mahabub Sumon",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-sudip-biswas-deep-anindita-mimi-mahabub-sumon",
+   "published": "2026-01-18",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Tanzika Amin & Imtiaz Barshon",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-tanzika-amin-imtiaz-barshon",
+   "published": "2025-12-16",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Tawsif Mahbub",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-tawsif-mahbub-dlqcwhji",
+   "published": "2025-07-22",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Tawsif Mahbub & Tasnia Farin",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-tawsif-mahbub-tasnia-farin-ryqixhba",
+   "published": "2025-07-22",
+   "minutes": 31,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Taroka Kothon: Tawsif Mahbub & Tasnia Farin",
    "url": "https://iscreen.com.bd/content/details/video/taroka-kothon-tawsif-mahbub-tasnia-farin",
    "published": "2024-09-30",
    "minutes": 31,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Zaher Alvi",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-zaher-alvi-gmoigcrl",
+   "published": "2025-07-22",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Zakia Bari Mamo",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-zakia-bari-mamo-rkliyzbh",
+   "published": "2025-07-22",
+   "minutes": 32,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Taroka Kothon: Zarin Mahmood",
+   "url": "https://iscreen.com.bd/content/details/episode/taroka-kothon-zarin-mahmood-putltbaq",
+   "published": "2025-07-23",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (A highly charged election campaign)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-a-highly-charged-election-campaign",
+   "published": "2026-02-07",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (A shift in the political landscape)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-a-shift-in-the-political-landscape",
+   "published": "2026-01-11",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Bangladesh in the Global Context)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-bangladesh-in-the-global-context",
+   "published": "2026-01-11",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25431,12 +28601,162 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "To The Point (Conspiracy about the election!)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-conspiracy-about-the-election",
+   "published": "2025-11-12",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Debate and controversy over the election)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-debate-and-controversy-over-the-election",
+   "published": "2026-02-10",
+   "minutes": 51,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Disagreement between BNP and Jamaat)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-disagreement-between-bnp-and-jamaat",
+   "published": "2025-11-03",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Distribution of Power)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-distribution-of-power",
+   "published": "2025-12-30",
+   "minutes": 39,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "To The Point (Dr. Yunus's visit to the United States)",
    "url": "https://iscreen.com.bd/content/details/video/to-the-point-dr-yunus-s-visit-to-the-united-states",
    "published": "2024-09-30",
    "minutes": 22,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Earthquake concern and state alert)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-earthquake-concern-and-state-alert",
+   "published": "2025-11-24",
+   "minutes": 37,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Election Disruption Attempt)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-election-disruption-attempt",
+   "published": "2025-11-02",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Election Symbol and RPO)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-election-symbol-and-rpo",
+   "published": "2025-10-26",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Election, Law and Order Situation)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-why-are-there-rumors-about-the-election-ghbjvlmy",
+   "published": "2025-11-11",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Electoral Preparation & Concerns)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-electoral-preparation-concerns",
+   "published": "2025-11-15",
+   "minutes": 33,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Everyone is worried about the election)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-everyone-is-worried-about-the-election",
+   "published": "2025-11-19",
+   "minutes": 36,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Fighting during election campaign)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-fighting-during-election-campaign",
+   "published": "2026-01-28",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (How will the new government be?)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-how-will-the-new-government-be",
+   "published": "2026-02-17",
+   "minutes": 26,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Ideals of Martyr Ziaur Rahman)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-ideals-of-martyr-ziaur-rahman",
+   "published": "2026-01-21",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (India-Bangladesh on the Sheikh Hasina issue)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-india-bangladesh-on-the-sheikh-hasina-issue",
+   "published": "2025-11-22",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Let everyone stay in love)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-let-everyone-stay-in-love",
+   "published": "2026-02-15",
+   "minutes": 21,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25451,12 +28771,72 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "To The Point (National Election and Security)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-national-election-and-security",
+   "published": "2025-10-30",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (November Revolution and present time)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-november-revolution-and-present-time",
+   "published": "2025-11-08",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "To The Point (Past and present of the future)",
    "url": "https://iscreen.com.bd/content/details/video/to-the-point-past-and-present-of-the-future",
    "published": "2024-07-31",
    "minutes": 60,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Political earthquake in the election)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-political-earthquake-in-the-election",
+   "published": "2025-11-25",
+   "minutes": 37,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Politics about women)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-politics-about-women",
+   "published": "2026-01-30",
+   "minutes": 44,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (PR or Caretaker Government)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-pr-or-caretaker-government",
+   "published": "2025-10-22",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Public Opinion on the July Certificate)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-public-opinion-on-the-july-certificate",
+   "published": "2025-11-02",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25471,12 +28851,172 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "To The Point (Referendum and National Parliamentary Election)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-referendum-and-national-parliamentary-election",
+   "published": "2025-11-15",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Referendum and Women’s Leadership)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-referendum-and-women-s-leadership",
+   "published": "2026-02-05",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Role of the Government in a Referendum)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-role-of-the-government-in-a-referendum",
+   "published": "2026-01-19",
+   "minutes": 39,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Say YES in the referendum)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-say-yes-in-the-referendum",
+   "published": "2026-02-02",
+   "minutes": 43,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Seven days to reach consensus)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-seven-days-to-reach-consensus",
+   "published": "2025-11-04",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Signs of conflict surrounding the election)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-signs-of-conflict-surrounding-the-election",
+   "published": "2025-10-28",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "To The Point (Student Politics and Mob Justice)",
    "url": "https://iscreen.com.bd/content/details/video/to-the-point-student-politics-and-mob-justice",
    "published": "2024-08-31",
    "minutes": 23,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (The Constitution officially recognizes the July Certificate)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-the-constitution-officially-recognizes-the-july-certificate",
+   "published": "2025-10-19",
+   "minutes": 45,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (The Future of Elections and PR)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-the-future-of-elections-and-pr",
+   "published": "2025-10-21",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (The importance of Bangladesh in geopolitics)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-the-importance-of-bangladesh-in-geopolitics",
+   "published": "2025-10-29",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (The Role of the Administration in Elections)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-the-role-of-the-administration-in-elections",
+   "published": "2026-02-03",
+   "minutes": 38,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Waiting for the oath)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-waiting-for-the-oath",
+   "published": "2026-02-18",
+   "minutes": 25,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (What do elections and arson indicate?)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-what-do-elections-and-arson-indicate",
+   "published": "2025-10-21",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (What is the future of the Awami League?)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-what-is-the-future-of-the-awami-league",
+   "published": "2025-11-22",
+   "minutes": 42,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (What will the Awami League do now?)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-what-will-the-awami-league-do-now",
+   "published": "2025-11-18",
+   "minutes": 28,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Why are there rumors about the election?)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-why-are-there-rumors-about-the-election",
+   "published": "2025-11-10",
+   "minutes": 29,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "To The Point (Why is the National Government being discussed?)",
+   "url": "https://iscreen.com.bd/content/details/episode/to-the-point-why-is-the-national-government-being-discussed",
+   "published": "2026-01-12",
+   "minutes": 27,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25491,12 +29031,72 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Today's Breaking News 02.00 PM",
+   "url": "https://iscreen.com.bd/content/details/episode/breaking-news-9-00-am-01-01-2026",
+   "published": "2026-01-01",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Today's Breaking News 07:00 AM",
+   "url": "https://iscreen.com.bd/content/details/episode/breaking-news-07-00-pm-09-02-2025",
+   "published": "2024-02-21",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Today's Breaking News 07:00 PM",
+   "url": "https://iscreen.com.bd/content/details/episode/today-s-breaking-news-07-00-pm",
+   "published": "2026-01-25",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Today's Breaking News 09:00 PM",
+   "url": "https://iscreen.com.bd/content/details/episode/today-s-breaking-news-09-00-pm",
+   "published": "2026-01-25",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Today's Breaking News 09.00 AM",
+   "url": "https://iscreen.com.bd/content/details/episode/breaking-news-07-00-am-01-01-2026",
+   "published": "2026-01-01",
+   "minutes": 30,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Tritiyo Matra (Episode- 3)",
    "url": "https://iscreen.com.bd/content/details/video/tritiyo-matra-episode-3",
    "published": "2024-11-30",
    "minutes": 60,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra (Episode-01)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-01-woxccevv",
+   "published": "2024-07-01",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25531,12 +29131,552 @@
   {
    "platform": "iscreen",
    "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 34)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-34",
+   "published": "2025-10-19",
+   "minutes": 50,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 35)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-35",
+   "published": "2025-10-21",
+   "minutes": 54,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 36)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-36",
+   "published": "2025-10-22",
+   "minutes": 59,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 37)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-37",
+   "published": "2025-10-23",
+   "minutes": 54,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 39)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-39",
+   "published": "2025-10-25",
+   "minutes": 60,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 40)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-40",
+   "published": "2025-10-26",
+   "minutes": 53,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 41)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-41",
+   "published": "2025-10-27",
+   "minutes": 62,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 42)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-42",
+   "published": "2025-10-28",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 43)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-43",
+   "published": "2025-10-29",
+   "minutes": 50,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 44)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-44",
+   "published": "2025-10-30",
+   "minutes": 51,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 45)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-45",
+   "published": "2025-11-02",
+   "minutes": 55,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 46)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-46",
+   "published": "2025-11-02",
+   "minutes": 55,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 47)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-47",
+   "published": "2025-11-02",
+   "minutes": 59,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 48)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-48",
+   "published": "2025-11-03",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 49)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-49",
+   "published": "2025-11-04",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 50)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-50",
+   "published": "2025-11-05",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 51)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-51",
+   "published": "2025-11-08",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 52)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-52",
+   "published": "2025-11-10",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 53)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-53",
+   "published": "2025-11-11",
+   "minutes": 53,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 54)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-54",
+   "published": "2025-11-11",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 55)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-55",
+   "published": "2025-11-12",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 56)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-56",
+   "published": "2025-11-15",
+   "minutes": 51,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 57)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-57",
+   "published": "2025-11-15",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 58)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-58",
+   "published": "2025-11-18",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 59)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-59",
+   "published": "2025-11-19",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 60)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-60",
+   "published": "2025-11-22",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 61)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-61",
+   "published": "2025-11-22",
+   "minutes": 59,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 62)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-62",
+   "published": "2025-11-24",
+   "minutes": 54,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 63)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-63",
+   "published": "2025-11-24",
+   "minutes": 52,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 64)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-64",
+   "published": "2025-11-25",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 67)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-67",
+   "published": "2026-01-10",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 68)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-68",
+   "published": "2026-01-11",
+   "minutes": 58,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 69)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-69",
+   "published": "2026-01-12",
+   "minutes": 54,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 70)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-70",
+   "published": "2026-01-13",
+   "minutes": 54,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 71)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-71",
+   "published": "2026-01-19",
+   "minutes": 53,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 72)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-72",
+   "published": "2026-01-21",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 73)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-73",
+   "published": "2026-01-28",
+   "minutes": 53,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 74)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-74",
+   "published": "2026-01-30",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 75)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-75",
+   "published": "2026-02-02",
+   "minutes": 55,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 76)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-76",
+   "published": "2026-02-02",
+   "minutes": 53,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 77)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-77",
+   "published": "2026-02-03",
+   "minutes": 56,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 78)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-78",
+   "published": "2026-02-05",
+   "minutes": 51,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 79)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-79",
+   "published": "2026-02-07",
+   "minutes": 59,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 80)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-80",
+   "published": "2026-02-08",
+   "minutes": 50,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 81)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-81",
+   "published": "2026-02-10",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 82)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-82",
+   "published": "2026-02-15",
+   "minutes": 59,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 83)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-83",
+   "published": "2026-02-17",
+   "minutes": 60,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Tritiyo Matra: (Episode: 84)",
+   "url": "https://iscreen.com.bd/content/details/episode/tritiyo-matra-episode-84",
+   "published": "2026-02-18",
+   "minutes": 57,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
    "title": "Waiting For Baby",
    "url": "https://iscreen.com.bd/content/details/video/waiting-for-baby",
    "published": "2025-11-08",
    "minutes": 51,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Wind of Election (Episode- 1)",
+   "url": "https://iscreen.com.bd/content/details/episode/wind-of-election-episode-1",
+   "published": "2026-01-27",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Wind of Election (Episode- 2)",
+   "url": "https://iscreen.com.bd/content/details/episode/wind-of-election-episode-2",
+   "published": "2026-01-28",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Wind of Election (Episode- 3)",
+   "url": "https://iscreen.com.bd/content/details/episode/wind-of-election-episode-3",
+   "published": "2026-01-29",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Wind of Election (Episode- 4)",
+   "url": "https://iscreen.com.bd/content/details/episode/wind-of-election-episode-4",
+   "published": "2026-02-02",
+   "minutes": 22,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Wind of Election (Episode- 5)",
+   "url": "https://iscreen.com.bd/content/details/episode/wind-of-election-episode-5",
+   "published": "2026-02-05",
+   "minutes": 23,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "natok",
+   "title": "Wind of Election (Episode- 6)",
+   "url": "https://iscreen.com.bd/content/details/episode/wind-of-election-episode-6",
+   "published": "2026-02-07",
+   "minutes": 24,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25567,6 +29707,26 @@
    "minutes": 1,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
+   "title": "Bhai Brother Express",
+   "url": "https://iscreen.com.bd/content/details/series/bhaibrothers-express",
+   "published": "2023-12-12",
+   "minutes": 1,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
+   "title": "Bhashar Golpo",
+   "url": "https://iscreen.com.bd/content/details/series/bhashar-golpo-nunfuheb",
+   "published": "2024-02-18",
+   "minutes": 1,
+   "access": "free",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -25691,6 +29851,16 @@
   {
    "platform": "iscreen",
    "kind": "series",
+   "title": "Choto kaku -  Kaku Jokhon Comillai",
+   "url": "https://iscreen.com.bd/content/details/series/choto-kaku-kaku-jokhon-comillai",
+   "published": "2023-12-29",
+   "minutes": 1,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
    "title": "Choto kaku - Mission Munshiganj",
    "url": "https://iscreen.com.bd/content/details/series/choto-kaku-mission-munshiganj",
    "published": "2025-04-10",
@@ -25801,6 +29971,16 @@
   {
    "platform": "iscreen",
    "kind": "series",
+   "title": "Kafela",
+   "url": "https://iscreen.com.bd/content/details/series/kafela-aughvzmg",
+   "published": "2024-02-17",
+   "minutes": 1,
+   "access": "paid",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
    "title": "Kede Chole Mon Aajkal",
    "url": "https://iscreen.com.bd/content/details/series/kede-chole-mon-aajkal",
    "published": "2026-05-10",
@@ -25877,6 +30057,16 @@
    "minutes": 1,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
+   "title": "Moncho Natok",
+   "url": "https://iscreen.com.bd/content/details/series/moncho-natok",
+   "published": "2024-03-15",
+   "minutes": 1,
+   "access": "paid",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -26047,6 +30237,26 @@
    "minutes": 1,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
+   "title": "Tritiyo Matra",
+   "url": "https://iscreen.com.bd/content/details/series/tritiyo-matra",
+   "published": "2024-04-29",
+   "minutes": 1,
+   "access": "free",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
+   "title": "Valentine's Special",
+   "url": "https://iscreen.com.bd/content/details/series/valentine-s-special",
+   "published": "2024-02-07",
+   "minutes": 1,
+   "access": "paid",
+   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
