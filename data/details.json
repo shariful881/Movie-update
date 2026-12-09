@@ -1319,7 +1319,7 @@
   "title": "Deepto Krishi",
   "release": "2024-07-05",
   "seasons": 1,
-  "episodes": 378,
+  "episodes": 380,
   "genres": "Entertainment",
   "cast": "Ashfaque Nipun",
   "directors": "",
@@ -1683,7 +1683,7 @@
   "title": "News Bulletin",
   "release": "2025-05-09",
   "seasons": 11,
-  "episodes": 1695,
+  "episodes": 1698,
   "genres": "News",
   "cast": "",
   "directors": "",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
   "seasons": 5,
-  "episodes": 98,
+  "episodes": 99,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2533,6 +2533,26 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/rajkumar",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/rajkumar",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Rajkumar",
+  "release": "2026-12-08",
+  "access": "পেইড",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32500,26 +32520,6 @@
   "kind": "সিনেমা",
   "og_type": "video.movie",
   "title": "Amar Aponar Cheye Apon Je Jon",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/aguner-poroshmoni-jrrxyvqw",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Aguner Poroshmoni",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/ami-akriti-adham",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Ami Akriti Adham",
   "release": "2023-11-01",
   "access": "ফ্রি",
   "origin": ""
