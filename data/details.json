@@ -420,12 +420,12 @@
   "url": "https://www.deeptoplay.com/series/aprokash",
   "kind": "ধারাবাহিক/সিরিজ",
   "title": "Aprokash",
-  "release": "",
-  "seasons": "",
-  "episodes": "",
-  "genres": "",
-  "cast": "",
-  "directors": "",
+  "release": "2022-11-15",
+  "seasons": 1,
+  "episodes": 6,
+  "genres": "Drama",
+  "cast": "Iftekhab Diner, Sumaiya Shimu, Azmeri Haque Badhan",
+  "directors": "Shovan Islam",
   "origin": "বাংলাদেশ"
  },
  {
@@ -1683,7 +1683,7 @@
   "title": "News Bulletin",
   "release": "2025-05-09",
   "seasons": 11,
-  "episodes": 1701,
+  "episodes": 1704,
   "genres": "News",
   "cast": "",
   "directors": "",
@@ -2536,6 +2536,16 @@
  },
  {
   "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/rajkumar-qoeftxmx",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "RAJKUMAR",
+  "release": "2026-12-11",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
   "url": "https://iscreen.com.bd/content/details/video/women-s-u19-asia-cup-2026-m-02",
   "kind": "বাদ",
   "og_type": "video.movie",
@@ -2562,16 +2572,6 @@
   "title": "iScreen - Movies, Series & TV",
   "release": "",
   "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/rajkumar",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Rajkumar",
-  "release": "2026-12-08",
-  "access": "পেইড",
   "origin": ""
  },
  {
