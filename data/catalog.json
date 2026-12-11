@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T11:36:28.483Z",
+ "generated_at": "2026-12-11T12:21:42.746Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
    "status": "ok",
-   "count": 572
+   "count": 573
   },
   "deeptoplay": {
    "name": "দীপ্ত প্লে",
@@ -24867,6 +24867,16 @@
    "minutes": 138,
    "access": "paid",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "movie",
+   "title": "RAJKUMAR",
+   "url": "https://iscreen.com.bd/content/details/video/rajkumar-qoeftxmx",
+   "published": "2026-12-11",
+   "minutes": 134,
+   "access": "paid",
+   "first_seen": "2026-12-11"
   },
   {
    "platform": "iscreen",
