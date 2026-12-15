@@ -32,7 +32,7 @@
   "title": "Bokulpur",
   "release": "2022-11-05",
   "seasons": 3,
-  "episodes": 1139,
+  "episodes": 1140,
   "genres": "Drama, Comedy",
   "cast": "Anisur Rahman Milon, Arfan Ahmed, Shyamal Mawla, Sushoma sarkar, Dipa Khondaker, Sharaf Ahmed Jibon, Saidur Rahman Pavel, Tahmina Sultana Mou",
   "directors": "Kaiser Ahmed, Hasan Rezaul",
@@ -1319,7 +1319,7 @@
   "title": "Deepto Krishi",
   "release": "2024-07-05",
   "seasons": 1,
-  "episodes": 381,
+  "episodes": 382,
   "genres": "Entertainment",
   "cast": "Ashfaque Nipun",
   "directors": "",
@@ -1904,7 +1904,7 @@
   "title": "Khusbu",
   "release": "2025-09-12",
   "seasons": 19,
-  "episodes": 376,
+  "episodes": 377,
   "genres": "Series",
   "cast": "Samira Khan Mahi, Intekhab Dinar, Nazia Haque Orsha, Misti Ghosh, Fazlur Rahman Babu",
   "directors": "Sazzad Shuman",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
   "seasons": 6,
-  "episodes": 105,
+  "episodes": 106,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2515,7 +2515,7 @@
   "title": "Ai Junior",
   "release": "2026-11-29",
   "seasons": 1,
-  "episodes": 9,
+  "episodes": 10,
   "genres": "Drama",
   "cast": "Rawnak Hasan, Richi Solaiman",
   "directors": "",
@@ -2533,6 +2533,56 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/women-s-u19-asia-cup-2026-m-12",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "Women's U19 Asia Cup 2026 M-12",
+  "release": "2026-12-15",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/women-s-u19-asia-cup-2026-m-11",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "Women's U19 Asia Cup 2026 M-11",
+  "release": "2026-12-15",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/bijoy-concert-2026",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Bijoy Concert 2026",
+  "release": "2026-12-15",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/hridoye-laal-sobuj",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Hridoye Laal Sobuj",
+  "release": "2026-12-15",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/duniya",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Duniya",
+  "release": "2026-12-15",
+  "access": "পেইড",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32471,56 +32521,6 @@
   "og_type": "video.movie",
   "title": "Sagorer Teer Theke",
   "release": "2023-10-29",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/phuler-kane-vromor",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Phuler Kane Vromor",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/chaya-hoye-tobu-pashe-roibo",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Chaya Hoye Tobu Pashe Roibo",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/aaj-keno-lagche-emon",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Aaj Keno Lagche Emon",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/shyamer-bashi",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Shyamer Bashi",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/tumi-je-amar",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Tumi Je Amar",
-  "release": "2023-11-01",
   "access": "ফ্রি",
   "origin": ""
  }
