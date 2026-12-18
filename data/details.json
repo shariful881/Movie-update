@@ -32,7 +32,7 @@
   "title": "Bokulpur",
   "release": "2022-11-05",
   "seasons": 3,
-  "episodes": 1141,
+  "episodes": 1142,
   "genres": "Drama, Comedy",
   "cast": "Anisur Rahman Milon, Arfan Ahmed, Shyamal Mawla, Sushoma sarkar, Dipa Khondaker, Sharaf Ahmed Jibon, Saidur Rahman Pavel, Tahmina Sultana Mou",
   "directors": "Kaiser Ahmed, Hasan Rezaul",
@@ -1683,7 +1683,7 @@
   "title": "News Bulletin",
   "release": "2025-05-09",
   "seasons": 11,
-  "episodes": 1715,
+  "episodes": 1719,
   "genres": "News",
   "cast": "",
   "directors": "",
@@ -1904,7 +1904,7 @@
   "title": "Khusbu",
   "release": "2025-09-12",
   "seasons": 19,
-  "episodes": 378,
+  "episodes": 379,
   "genres": "Series",
   "cast": "Samira Khan Mahi, Intekhab Dinar, Nazia Haque Orsha, Misti Ghosh, Fazlur Rahman Babu",
   "directors": "Sazzad Shuman",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
   "seasons": 6,
-  "episodes": 107,
+  "episodes": 108,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2515,7 +2515,7 @@
   "title": "Ai Junior",
   "release": "2026-11-29",
   "seasons": 1,
-  "episodes": 11,
+  "episodes": 12,
   "genres": "Drama",
   "cast": "Rawnak Hasan, Richi Solaiman",
   "directors": "",
@@ -2533,6 +2533,26 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/women-s-u19-asia-cup-2026-m-14",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "Women's U19 Asia Cup 2026 M-14",
+  "release": "2026-12-17",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/women-s-u19-asia-cup-2026-m-13",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "Women's U19 Asia Cup 2026 M-13",
+  "release": "2026-12-17",
+  "access": "পেইড",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32501,26 +32521,6 @@
   "og_type": "video.movie",
   "title": "Amar Chokher Jol Dekha",
   "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/tondra-hara-noyon",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Tondra Hara Noyon",
-  "release": "2023-11-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/sagorer-teer-theke",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Sagorer Teer Theke",
-  "release": "2023-10-29",
   "access": "ফ্রি",
   "origin": ""
  }
