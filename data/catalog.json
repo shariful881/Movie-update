@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:48:05.473Z",
+ "generated_at": "2026-12-19T02:44:00.177Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
@@ -18,8 +18,8 @@
   },
   "bongo": {
    "name": "বঙ্গ",
-   "status": "ok",
-   "count": 2123
+   "status": "error",
+   "error": "https://bongobd.com/sitemap.xml → HTTP 403"
   },
   "hoichoi": {
    "name": "হইচই",
