@@ -32,7 +32,7 @@
   "title": "Bokulpur",
   "release": "2022-11-05",
   "seasons": 3,
-  "episodes": 1144,
+  "episodes": 1145,
   "genres": "Drama, Comedy",
   "cast": "Anisur Rahman Milon, Arfan Ahmed, Shyamal Mawla, Sushoma sarkar, Dipa Khondaker, Sharaf Ahmed Jibon, Saidur Rahman Pavel, Tahmina Sultana Mou",
   "directors": "Kaiser Ahmed, Hasan Rezaul",
@@ -1319,7 +1319,7 @@
   "title": "Deepto Krishi",
   "release": "2024-07-05",
   "seasons": 1,
-  "episodes": 382,
+  "episodes": 383,
   "genres": "Entertainment",
   "cast": "Ashfaque Nipun",
   "directors": "",
@@ -1683,7 +1683,7 @@
   "title": "News Bulletin",
   "release": "2025-05-09",
   "seasons": 11,
-  "episodes": 1725,
+  "episodes": 1731,
   "genres": "News",
   "cast": "",
   "directors": "",
@@ -1904,7 +1904,7 @@
   "title": "Khusbu",
   "release": "2025-09-12",
   "seasons": 19,
-  "episodes": 381,
+  "episodes": 382,
   "genres": "Series",
   "cast": "Samira Khan Mahi, Intekhab Dinar, Nazia Haque Orsha, Misti Ghosh, Fazlur Rahman Babu",
   "directors": "Sazzad Shuman",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
   "seasons": 6,
-  "episodes": 110,
+  "episodes": 111,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2515,7 +2515,7 @@
   "title": "Ai Junior",
   "release": "2026-11-29",
   "seasons": 1,
-  "episodes": 14,
+  "episodes": 15,
   "genres": "Drama",
   "cast": "Rawnak Hasan, Richi Solaiman",
   "directors": "",
@@ -2533,6 +2533,46 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/acme-vs-seven-rigns",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/season/d3-t20-trophy-2026-s-01",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/series/d3-t20-trophy-2026",
+  "kind": "সিরিজ",
+  "og_type": "video.tv_show",
+  "title": "D3 T20 Trophy 2026",
+  "release": "2026-12-21",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-01",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-01",
+  "release": "2026-12-21",
+  "access": "পেইড",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32482,46 +32522,6 @@
   "title": "iScreen - Movies, Series & TV",
   "release": "",
   "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-xtydmfbf",
-  "kind": "গান",
-  "og_type": "video.movie",
-  "title": "Gaan Diye Shuru",
-  "release": "2023-12-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-cubxzhvz",
-  "kind": "গান",
-  "og_type": "video.movie",
-  "title": "Gaan Diye Shuru",
-  "release": "2023-12-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-korjsneb",
-  "kind": "গান",
-  "og_type": "video.movie",
-  "title": "Gaan Diye Shuru",
-  "release": "2023-12-01",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-aaqjlxep",
-  "kind": "গান",
-  "og_type": "video.movie",
-  "title": "Gaan Diye Shuru",
-  "release": "2023-12-01",
-  "access": "ফ্রি",
   "origin": ""
  }
 ]
