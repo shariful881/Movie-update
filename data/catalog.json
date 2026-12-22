@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T02:44:05.567Z",
+ "generated_at": "2026-12-22T04:21:53.035Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
    "status": "ok",
-   "count": 572
+   "count": 569
   },
   "deeptoplay": {
    "name": "দীপ্ত প্লে",
@@ -26477,36 +26477,6 @@
    "minutes": 45,
    "access": "paid",
    "first_seen": "2026-11-11"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
-   "title": "Gaan Diye Shuru",
-   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-xtydmfbf",
-   "published": "2023-12-01",
-   "minutes": 55,
-   "access": "free",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
-   "title": "Gaan Diye Shuru",
-   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-korjsneb",
-   "published": "2023-12-01",
-   "minutes": 62,
-   "access": "free",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
-   "title": "Gaan Diye Shuru",
-   "url": "https://iscreen.com.bd/content/details/video/gaan-diye-shuru-aaqjlxep",
-   "published": "2023-12-01",
-   "minutes": 57,
-   "access": "free",
-   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
