@@ -32,7 +32,7 @@
   "title": "Bokulpur",
   "release": "2022-11-05",
   "seasons": 3,
-  "episodes": 1145,
+  "episodes": 1146,
   "genres": "Drama, Comedy",
   "cast": "Anisur Rahman Milon, Arfan Ahmed, Shyamal Mawla, Sushoma sarkar, Dipa Khondaker, Sharaf Ahmed Jibon, Saidur Rahman Pavel, Tahmina Sultana Mou",
   "directors": "Kaiser Ahmed, Hasan Rezaul",
@@ -95,12 +95,12 @@
   "url": "https://www.deeptoplay.com/series/kholnayok",
   "kind": "ধারাবাহিক/সিরিজ",
   "title": "Kholnayok",
-  "release": "2022-11-15",
-  "seasons": 3,
-  "episodes": 55,
-  "genres": "Drama",
-  "cast": "Laila Hasan, Golam Kibria Tanveer, Sanjida Tanmoy, Fazlur Rahman Babu, Shilpi Sarkar Apu, Ishana Khan",
-  "directors": "Firoz Kabir Dollar, Firoze Kabir Dollar",
+  "release": "",
+  "seasons": "",
+  "episodes": "",
+  "genres": "",
+  "cast": "",
+  "directors": "",
   "origin": "বাংলাদেশ"
  },
  {
@@ -1903,7 +1903,7 @@
   "kind": "ধারাবাহিক/সিরিজ",
   "title": "Khusbu",
   "release": "2025-09-12",
-  "seasons": 19,
+  "seasons": 20,
   "episodes": 382,
   "genres": "Series",
   "cast": "Samira Khan Mahi, Intekhab Dinar, Nazia Haque Orsha, Misti Ghosh, Fazlur Rahman Babu",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
   "seasons": 6,
-  "episodes": 111,
+  "episodes": 112,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2515,7 +2515,7 @@
   "title": "Ai Junior",
   "release": "2026-11-29",
   "seasons": 1,
-  "episodes": 15,
+  "episodes": 16,
   "genres": "Drama",
   "cast": "Rawnak Hasan, Richi Solaiman",
   "directors": "",
@@ -2533,6 +2533,196 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-final",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 Final",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-qf2",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 QF2",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-qf1",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 QF1",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-elm",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 ELM",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-15",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-15",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-14",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-14",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-13",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-13",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-12",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-12",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-11",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-11",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-10",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-10",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-09",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-09",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-08",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-08",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-07",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-07",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-06",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-06",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-05",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-05",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-04",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-04",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-03",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-03",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-02",
+  "kind": "বাদ",
+  "og_type": "video.movie",
+  "title": "D3 Trophy T20 M-02",
+  "release": "2026-12-22",
+  "access": "ফ্রি",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/eti-chittra",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Eti Chittra",
+  "release": "2026-12-22",
+  "access": "পেইড",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -2566,12 +2756,12 @@
  },
  {
   "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20-m-01",
+  "url": "https://iscreen.com.bd/content/details/video/d3-trophy-t20",
   "kind": "বাদ",
   "og_type": "video.movie",
-  "title": "D3 Trophy T20 M-01",
+  "title": "D3 Trophy T20",
   "release": "2026-12-21",
-  "access": "পেইড",
+  "access": "ফ্রি",
   "origin": ""
  },
  {
@@ -2582,16 +2772,6 @@
   "title": "Women's U19 Asia Cup Final 2026",
   "release": "2026-12-19",
   "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/bijoy-concert",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Bijoy Concert",
-  "release": "2026-12-19",
-  "access": "ফ্রি",
   "origin": ""
  },
  {
@@ -32337,186 +32517,6 @@
  {
   "platform": "iscreen",
   "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-32",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-31",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-30",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-29",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-28",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-27",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-26",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/dhono-dhanno-pushpo-vora",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Dhono Dhanno Pushpo Vora",
-  "release": "2023-12-16",
-  "access": "ফ্রি",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/spartacus-71",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Spartacus ' 71",
-  "release": "2023-12-15",
-  "access": "ফ্রি",
-  "origin": "পাকিস্তান"
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/emon-deshti-kothao-khuje-pabe-nako-tumi",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Emon Deshti Kothao Khuje Pabe Nako Tumi",
-  "release": "2023-12-15",
-  "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/season/bhaibrothers-express-yqnylvgg",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/series/bhaibrothers-express",
-  "kind": "সিরিজ",
-  "og_type": "video.tv_show",
-  "title": "Bhai Brother Express",
-  "release": "2023-12-12",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/patla-khan-lane-a-bagh-ashiachilo",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/the-original-artist",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/litoner-goribi-flat",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/pata-jhorar-din",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/sonali-danar-chil",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ayesha",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/modern-times",
   "kind": "বাদ",
   "og_type": "website",
   "title": "iScreen - Movies, Series & TV",
