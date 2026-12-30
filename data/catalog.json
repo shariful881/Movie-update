@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T04:59:43.695Z",
+ "generated_at": "2026-12-30T03:47:23.920Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
    "status": "ok",
-   "count": 568
+   "count": 566
   },
   "deeptoplay": {
    "name": "দীপ্ত প্লে",
@@ -25081,26 +25081,6 @@
   {
    "platform": "iscreen",
    "kind": "natok",
-   "title": "Amar Praner Manush Ache prane",
-   "url": "https://iscreen.com.bd/content/details/video/amar-praner-manush-ache-prane",
-   "published": "2023-11-28",
-   "minutes": 61,
-   "access": "paid",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
-   "title": "Anakankhito Biye",
-   "url": "https://iscreen.com.bd/content/details/video/anakankhito-biye",
-   "published": "2023-11-29",
-   "minutes": 51,
-   "access": "paid",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
    "title": "And We Cross The Same Road",
    "url": "https://iscreen.com.bd/content/details/video/-and-we-cross-the-same-road",
    "published": "2025-12-03",
@@ -25127,16 +25107,6 @@
    "minutes": 51,
    "access": "paid",
    "first_seen": "2026-11-11"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
-   "title": "Bhai Boro Bipode",
-   "url": "https://iscreen.com.bd/content/details/video/bhai-boro-bipode",
-   "published": "2023-11-29",
-   "minutes": 45,
-   "access": "paid",
-   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -26447,16 +26417,6 @@
    "minutes": 22,
    "access": "free",
    "first_seen": "2026-11-11"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
-   "title": "Foreign Baburchi",
-   "url": "https://iscreen.com.bd/content/details/video/foreign-baburchi",
-   "published": "2023-11-29",
-   "minutes": 41,
-   "access": "paid",
-   "first_seen": "2026-12-07"
   },
   {
    "platform": "iscreen",
@@ -30071,6 +30031,16 @@
   {
    "platform": "iscreen",
    "kind": "series",
+   "title": "Pran Bhomra",
+   "url": "https://iscreen.com.bd/content/details/series/pran-bhomra",
+   "published": "2026-12-29",
+   "minutes": 1,
+   "access": "free",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
    "title": "Prokriti O Jibon",
    "url": "https://iscreen.com.bd/content/details/series/prokriti-o-jibon-series",
    "published": "2025-07-21",
@@ -30187,6 +30157,16 @@
    "minutes": 1,
    "access": "free",
    "first_seen": "2026-11-11"
+  },
+  {
+   "platform": "iscreen",
+   "kind": "series",
+   "title": "The C-Suite Circle With Iqbal Bahar",
+   "url": "https://iscreen.com.bd/content/details/series/the-c-suite-circle",
+   "published": "2026-12-29",
+   "minutes": 1,
+   "access": "paid",
+   "first_seen": "2026-12-30"
   },
   {
    "platform": "iscreen",
