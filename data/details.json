@@ -32,7 +32,7 @@
   "title": "Bokulpur",
   "release": "2022-11-05",
   "seasons": 3,
-  "episodes": 1151,
+  "episodes": 1152,
   "genres": "Drama, Comedy",
   "cast": "Anisur Rahman Milon, Arfan Ahmed, Shyamal Mawla, Sushoma sarkar, Dipa Khondaker, Sharaf Ahmed Jibon, Saidur Rahman Pavel, Tahmina Sultana Mou",
   "directors": "Kaiser Ahmed, Hasan Rezaul",
@@ -1904,7 +1904,7 @@
   "title": "Khusbu",
   "release": "2025-09-12",
   "seasons": 20,
-  "episodes": 388,
+  "episodes": 389,
   "genres": "Series",
   "cast": "Samira Khan Mahi, Intekhab Dinar, Nazia Haque Orsha, Misti Ghosh, Fazlur Rahman Babu",
   "directors": "Sazzad Shuman",
@@ -2450,7 +2450,7 @@
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
   "seasons": 6,
-  "episodes": 117,
+  "episodes": 118,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
   "directors": "Hilal Saral",
@@ -2515,7 +2515,7 @@
   "title": "Ai Junior",
   "release": "2026-11-29",
   "seasons": 2,
-  "episodes": 21,
+  "episodes": 22,
   "genres": "Drama",
   "cast": "Rawnak Hasan, Richi Solaiman",
   "directors": "",
@@ -2533,6 +2533,66 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/series/pran-bhomra",
+  "kind": "সিরিজ",
+  "og_type": "video.tv_show",
+  "title": "Pran Bhomra",
+  "release": "2026-12-29",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/the-c-suite-circle-epi-03",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/the-c-suite-circle-epi-02",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/the-c-suite-circle-epi-01",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/season/the-c-suite-circle-s01",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/series/the-c-suite-circle",
+  "kind": "সিরিজ",
+  "og_type": "video.tv_show",
+  "title": "The C-Suite Circle With Iqbal Bahar",
+  "release": "2026-12-29",
+  "access": "",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32462,66 +32522,6 @@
   "title": "Matinee Show",
   "release": "2023-11-29",
   "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/foreign-baburchi",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Foreign Baburchi",
-  "release": "2023-11-29",
-  "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/bhai-boro-bipode",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Bhai Boro Bipode",
-  "release": "2023-11-29",
-  "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/anakankhito-biye",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Anakankhito Biye",
-  "release": "2023-11-29",
-  "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/amar-praner-manush-ache-prane",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Amar Praner Manush Ache prane",
-  "release": "2023-11-28",
-  "access": "পেইড",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-50",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-49",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
   "origin": ""
  }
 ]
