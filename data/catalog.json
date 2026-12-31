@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T03:47:23.920Z",
+ "generated_at": "2026-12-31T03:55:15.492Z",
  "sources": {
   "iscreen": {
    "name": "আই স্ক্রিন",
    "status": "ok",
-   "count": 566
+   "count": 565
   },
   "deeptoplay": {
    "name": "দীপ্ত প্লে",
@@ -18,8 +18,8 @@
   },
   "bongo": {
    "name": "বঙ্গ",
-   "status": "ok",
-   "count": 2123
+   "status": "error",
+   "error": "https://bongobd.com/sitemap.xml → HTTP 403"
   },
   "hoichoi": {
    "name": "হইচই",
@@ -26821,16 +26821,6 @@
   {
    "platform": "iscreen",
    "kind": "natok",
-   "title": "Matinee Show",
-   "url": "https://iscreen.com.bd/content/details/video/matinee-show",
-   "published": "2023-11-29",
-   "minutes": 56,
-   "access": "paid",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "platform": "iscreen",
-   "kind": "natok",
    "title": "Mon Puran",
    "url": "https://iscreen.com.bd/content/details/episode/mon-puran-yfibekmk",
    "published": "2026-02-07",
@@ -30031,11 +30021,11 @@
   {
    "platform": "iscreen",
    "kind": "series",
-   "title": "Pran Bhomra",
+   "title": "Pranvomra",
    "url": "https://iscreen.com.bd/content/details/series/pran-bhomra",
    "published": "2026-12-29",
    "minutes": 1,
-   "access": "free",
+   "access": "paid",
    "first_seen": "2026-12-30"
   },
   {
