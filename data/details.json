@@ -1319,7 +1319,7 @@
   "title": "Deepto Krishi",
   "release": "2024-07-05",
   "seasons": 1,
-  "episodes": 387,
+  "episodes": 389,
   "genres": "Entertainment",
   "cast": "Ashfaque Nipun",
   "directors": "",
@@ -1720,11 +1720,11 @@
   "url": "https://www.deeptoplay.com/tv-shows/beyond-border",
   "kind": "টিভি শো",
   "title": "Beyond Border",
-  "release": "2025-05-12",
-  "seasons": 1,
-  "episodes": 1,
-  "genres": "Entertainment",
-  "cast": "Ashfaque Nipun",
+  "release": "",
+  "seasons": "",
+  "episodes": "",
+  "genres": "",
+  "cast": "",
   "directors": "",
   "origin": "বাংলাদেশ"
  },
@@ -2320,7 +2320,7 @@
   "title": "Chular Par",
   "release": "2026-04-15",
   "seasons": 1,
-  "episodes": 18,
+  "episodes": 19,
   "genres": "Entertainment",
   "cast": "Ashfaque Nipun",
   "directors": "",
@@ -2500,9 +2500,9 @@
   "url": "https://www.deeptoplay.com/micro-drama/behula-lokkhindor",
   "kind": "মাইক্রো ড্রামা",
   "title": "Behula Lokkhindor",
-  "release": "2026-11-22",
+  "release": "2026-11-18",
   "seasons": 1,
-  "episodes": 2,
+  "episodes": 13,
   "genres": "Entertainment",
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
@@ -2533,6 +2533,106 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/pranvomra-epi-04",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/pranvomra-epi-03",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/pranvomra-epi-02",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/morning-bell",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Morning Bell",
+  "release": "2026-12-30",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/silent-connection",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Silent Connection",
+  "release": "2026-12-30",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/project-possible",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Project Possible",
+  "release": "2026-12-30",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/lights-on",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Lights ON",
+  "release": "2026-12-30",
+  "access": "পেইড",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/episode/pranvomra-epi-01",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/season/pran-bhomra-s01",
+  "kind": "বাদ",
+  "og_type": "website",
+  "title": "iScreen - Movies, Series & TV",
+  "release": "",
+  "access": "",
+  "origin": ""
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/band-fest",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Band Fest",
+  "release": "2026-12-30",
+  "access": "ফ্রি",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32422,106 +32522,6 @@
   "title": "iScreen - Movies, Series & TV",
   "release": "",
   "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-66",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-58",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-57",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-56",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-55",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-54",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-53",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-52-tgafqvft",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-51",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/video/matinee-show",
-  "kind": "সিনেমা",
-  "og_type": "video.movie",
-  "title": "Matinee Show",
-  "release": "2023-11-29",
-  "access": "পেইড",
   "origin": ""
  }
 ]
