@@ -1306,7 +1306,7 @@
   "title": "Bhalobasha Firey Elo",
   "release": "2024-06-26",
   "seasons": 9,
-  "episodes": 170,
+  "episodes": 0,
   "genres": "Series",
   "cast": "Özge Özpirinçci, Buğra Gülsoy, Mert Öcal, Can Sipahi, Nilay Deniz",
   "directors": "Ersoy Güler",
@@ -1863,12 +1863,12 @@
   "url": "https://www.deeptoplay.com/series/rupnagar",
   "kind": "ধারাবাহিক/সিরিজ",
   "title": "Rupnagar",
-  "release": "",
-  "seasons": "",
-  "episodes": "",
-  "genres": "",
-  "cast": "",
-  "directors": "",
+  "release": "2025-09-01",
+  "seasons": 16,
+  "episodes": 310,
+  "genres": "Series",
+  "cast": "Shamol Mawla, A Kh M Hasan, Anika kabir shokh, Imtu Ratish, Safana Namni, Shafiul Raj, Sanjida Tasnim",
+  "directors": "Kaysar Ahmed",
   "origin": "বাংলাদেশ"
  },
  {
@@ -2449,7 +2449,7 @@
   "kind": "ধারাবাহিক/সিরিজ",
   "title": "Ananta Bhalobasha",
   "release": "2026-08-11",
-  "seasons": 6,
+  "seasons": 7,
   "episodes": 120,
   "genres": "Series",
   "cast": "Burak Özçivit, Neslihan Atagül",
@@ -2533,6 +2533,16 @@
   "cast": "Abu Hurayra Tanvir, Tanzika Amin, Rukaiya Jahan Chamak, Irfan Sajjad",
   "directors": "",
   "origin": "বাংলাদেশ"
+ },
+ {
+  "platform": "iscreen",
+  "url": "https://iscreen.com.bd/content/details/video/banglabid-mvgfuzxc",
+  "kind": "সিনেমা",
+  "og_type": "video.movie",
+  "title": "Banglabid",
+  "release": "2027-01-01",
+  "access": "ফ্রি",
+  "origin": ""
  },
  {
   "platform": "iscreen",
@@ -32507,16 +32517,6 @@
  {
   "platform": "iscreen",
   "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-63",
-  "kind": "বাদ",
-  "og_type": "website",
-  "title": "iScreen - Movies, Series & TV",
-  "release": "",
-  "access": "",
-  "origin": ""
- },
- {
-  "platform": "iscreen",
-  "url": "https://iscreen.com.bd/content/details/episode/ekanno-borti-episode-62",
   "kind": "বাদ",
   "og_type": "website",
   "title": "iScreen - Movies, Series & TV",
